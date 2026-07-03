@@ -121,6 +121,3 @@
 <img src="under-construction.gif">
 
 <div align="center">
-  
-### Made with ❤️ by [ElonCoding](https://github.com/ElonCoding)
-</div>
