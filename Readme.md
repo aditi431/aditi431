@@ -117,7 +117,3 @@
 <div align="center">
 
 **Thanks for visiting! Let's build something amazing together. 🚀**
-
-<img src="under-construction.gif">
-
-<div align="center">
